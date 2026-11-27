@@ -11,7 +11,7 @@ sarit-portfolio/
 ├── index.html                  ← Main portfolio page
 ├── style.css                   ← Styles, theming, responsive layout
 ├── main.js                     ← Interactions and GitHub profile data
-├── sarit final resume.pdf      ← Downloadable resume
+├── sarit_choudhary_Resume.pdf      ← Downloadable resume
 └── README.md
 ```
 
@@ -22,7 +22,7 @@ sarit-portfolio/
 ### 1. Add Your Resume
 Place your resume PDF in the root folder:
 ```
-sarit-portfolio/sarit final resume.pdf
+sarit-portfolio/sarit_choudhary_Resume.pdf
 ```
 The "Download Resume" button links to this file automatically.
 
